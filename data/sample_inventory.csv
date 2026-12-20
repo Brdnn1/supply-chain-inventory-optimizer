@@ -1,0 +1,13 @@
+sku,category,avg_daily_demand,daily_demand_std,unit_cost_usd,order_cost_usd,holding_rate,lead_time_days,current_stock
+SKU-101,Electronica,45.0,8.5,120.0,65.0,0.22,7,310
+SKU-102,Electronica,18.0,4.2,340.0,80.0,0.20,10,250
+SKU-103,Hogar,110.0,15.0,18.5,35.0,0.25,5,480
+SKU-104,Hogar,75.0,11.0,24.0,35.0,0.25,5,620
+SKU-105,Ferreteria,32.0,6.0,42.0,40.0,0.18,6,180
+SKU-106,Ferreteria,9.5,2.8,195.0,55.0,0.20,12,145
+SKU-107,Consumo,240.0,30.0,4.5,25.0,0.28,3,680
+SKU-108,Consumo,150.0,22.0,7.2,25.0,0.28,4,890
+SKU-109,Oficina,28.0,5.0,15.0,30.0,0.20,5,190
+SKU-110,Oficina,6.0,1.9,85.0,45.0,0.18,8,70
+SKU-111,Industrial,14.0,3.5,410.0,95.0,0.22,14,195
+SKU-112,Industrial,52.0,9.0,31.0,50.0,0.20,7,350
